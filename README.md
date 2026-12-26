@@ -179,7 +179,7 @@ git commit -m "전효민 / Problem01 / 20261216"
 ## 4) Push
 
 ```bash
-git push origin main
+git push origin master
 ```
 
 Push 완료 후 GitHub에서 정상적으로 업로드되었는지 확인합니다.
